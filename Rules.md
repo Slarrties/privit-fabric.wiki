@@ -1,5 +1,3 @@
-# Rules
-
 A **Rule** (in the context of this mod) - is a game condition that limits certain actions or events caused by a player. Rules only work inside a **region**. 
 
 Each region can have its own list of allowed or disallowed rules for each player. Below is the full list of available rules and how they work in detail. 
