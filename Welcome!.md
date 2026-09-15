@@ -10,7 +10,7 @@ Welcome! This wiki will help you understand how to use **privit** mod.
 
 ## 🚀 Where to start?
 
-* **New to the mod?** Read the [[Getting Started](https://github.com/Slarrties/privit-fabric/wiki/How-to-use)](Getting-Started) guide to learn how to use the Region Table.
-* **Want to know what you can protect?** Check the [[Rules](https://github.com/Slarrties/privit-fabric/wiki/Rules)](Rules) page for a full list of limitations.
-* **Are you a server admin/world host?** Don't forget to check the [[Configuration](https://github.com/Slarrties/privit-fabric/wiki/Configuration)](Configuration) page to set up global limits and defaults.
-* **Also, mod have console commands instrumental!** Check the [[Commands](https://github.com/Slarrties/privit-fabric/wiki/Home/Commands)](Commands) page.
+* **New to the mod?** Read the [how to use](https://github.com/Slarrties/privit-fabric/wiki/How-to-use) guide to learn how to use the Region Table.
+* **Want to know what you can protect?** Check the [rules](https://github.com/Slarrties/privit-fabric/wiki/Rules) page for a full list of limitations.
+* **Are you a server admin/world host?** Don't forget to check the [configuration](https://github.com/Slarrties/privit-fabric/wiki/Configuration) page to set up global limits and defaults.
+* **Also, mod have console commands instrumental!** Check the [commands](https://github.com/Slarrties/privit-fabric/wiki/Home/Commands) page.
