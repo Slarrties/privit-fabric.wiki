@@ -1,5 +1,3 @@
-# Welcome to the Privit Wiki!
-
 Welcome! This wiki will help you understand how to use **privit** mod. 
 
 ## 🚀 Where to start?
