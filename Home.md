@@ -2,12 +2,6 @@
 
 Welcome! This wiki will help you understand how to use **privit** mod. 
 
-## ✨ Key Features
-
-* **Region Table:** A special block to manage your regions using a visual GUI. No need to remember complex commands!
-* **Deep Customization:** Control everything with **Rules**. Decide exactly who can build, fight, or open chests.
-* **Custom Groups:** Create groups for players and give them specific permissions.
-
 ## 🚀 Where to start?
 
 * **New to the mod?** Read the [how to use](https://github.com/Slarrties/privit-fabric/wiki/How-to-use) guide to learn how to use the Region Table.
