@@ -1,5 +1,3 @@
-# Commands
-
 This mod provides a set of in-game commands to manage regions and settings. 
 
 ## Permissions: Regular Players vs. Admins
