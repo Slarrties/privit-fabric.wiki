@@ -1,8 +1,5 @@
 # Getting Started: How to Use the Region Table
 
-> [!NOTE]
-> This guide is based on mod version **v1.1.2**. Newer versions may have small differences.
-
 This page explains step-by-step how to use the **Region Table** to create and manage your **regions**.
 
 ## 1. Getting the Region Table
