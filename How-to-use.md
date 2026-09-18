@@ -3,7 +3,7 @@
 > [!NOTE]
 > This guide is based on mod version **v1.1.2**. Newer versions may have small differences.
 
-This page explains step-by-step how to use the **Region Table** to create and manage your **Regions**.
+This page explains step-by-step how to use the **Region Table** to create and manage your **regions**.
 
 ## 1. Getting the Region Table
 
@@ -23,9 +23,9 @@ The interface has many buttons and fields. Let's look at what each part does.
 
 ---
 
-## 3. The "Properties" Tab (Setting up the Region)
+## 3. The "Properties" Tab (Setting up the region)
 
-By default, the **Properties** tab is open. This is where you set the size, name, and look of your Region.
+By default, the **Properties** tab is open. This is where you set the size, name, and look of your region.
 
 ### A. Global Tabs
 The two large buttons at the top switch between main sections:
@@ -33,39 +33,39 @@ The two large buttons at the top switch between main sections:
 * **Groups:** Set Rules and manage players (we will cover this later).
 
 ### B. Region Size (Coordinates)
-The 6 blue number fields control the size of the Region relative to the Region Table:
+The 6 blue number fields control the size of the region relative to the Region Table:
 * 🔴 **Red border:** X axis
 * 🟢 **Green border:** Y axis
 * 🔵 **Blue border:** Z axis
 
-*The number shows how far the Region border will be from the table.*
+*The number shows how far the region border will be from the table.*
 
 > [!TIP]
 > **The Center Icon:** Hover your mouse over the icon in the center of the fields to see useful info, like the total area and status.
-> * ⚪ **White:** Everything is fine. You can create the Region.
+> * ⚪ **White:** Everything is fine. You can create the region.
 > * 🟡 **Yellow:** Warning. Check notifications.
 > * 🔴 **Red:** Error. Something is blocking the creation (e.g., overlap).
 
 ### C. Region Name
-The text field at the bottom sets the Region's name. All players in your Region will see it. The name does not need to be unique; it is just for cosmetics.
+The text field at the bottom sets the region's name. All players in your region will see it. The name does not need to be unique; it is just for cosmetics.
 
 ### D. Color Picker
-The button next to the name lets you choose a color. This color will be used for the Region's grid and its name tag.
+The button next to the name lets you choose a color. This color will be used for the region's grid and its name tag.
 
 ### E. Visual Grid (The Eye Icon)
-The eye button toggles the visual grid that shows the Region borders. 
+The eye button toggles the visual grid that shows the region borders. 
 * **Important:** This is a *local* setting. If you turn off the grid, other players will not see it until they turn it on for themselves.
 
 **Grid Types:**
 ![Different Grid Types](https://raw.githubusercontent.com/wiki/Slarrties/privit-fabric/img/different%20grid%20types.png)
 * **Solid lines:** Active borders. All Rules are working inside.
-* **Dashed lines:** Draft mode. The Region is not saved yet. You must click "Create" to make the borders solid.
-* **Dashed lines with a cross:** Conflict. You selected an area that already belongs to someone else's Region. You cannot create a Region on top of an existing one.
+* **Dashed lines:** Draft mode. The region is not saved yet. You must click "Create" to make the borders solid.
+* **Dashed lines with a cross:** Conflict. You selected an area that already belongs to someone else's region. You cannot create a region on top of an existing one.
 
 ### F. Create / Delete Button
-The most important button is in the top right corner. The Region is not created until you click this.
-* If the button shows a **checkmark/plus**, it will create the Region.
-* If the button shows a **red cross**, the Region already exists. Clicking it will **delete** the Region.
+The most important button is in the top right corner. The region is not created until you click this.
+* If the button shows a **checkmark/plus**, it will create the region.
+* If the button shows a **red cross**, the region already exists. Clicking it will **delete** the region.
 
 ---
 
@@ -76,10 +76,10 @@ Click the **Groups** tab at the top to open the permissions menu:
 ![Groups GUI](https://raw.githubusercontent.com/wiki/Slarrties/privit-fabric/img/gui%202.png)
 
 ### A. Group List (Left Side)
-The left side shows the list of Groups. Click a group name to select and edit it. The selected group will have highlighted text.
+The left side shows the list of groups. Click a group name to select and edit it. The selected group will have highlighted text.
 
-Every Region has 2 default groups:
-* **Owners:** The only group that can edit Region properties (change borders, add new groups, etc.). You can have multiple player-owners in one region, but at least one is required. 
+Every region has 2 default groups:
+* **Owners:** The only group that can edit region properties (change borders, add new groups, etc.). You can have multiple player-owners in one region, but at least one is required. 
   > [!WARNING]
   > **Tip:** Only add players to the "Owners" group if you fully trust them. They will have the exact same rights as you!
 * **Visitors:** The Rules for this group apply to *all* players who are not added to any other group in this region. This means you don't need to set up rules for every single player on the server.
